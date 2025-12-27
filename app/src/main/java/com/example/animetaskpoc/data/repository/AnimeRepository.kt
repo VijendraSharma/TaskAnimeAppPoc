@@ -33,7 +33,6 @@ class AnimeRepository(
                     poster = it.images.jpg.image_url
                 )
             }
-            dao.clearAll()
             dao.insertAll(entities)
 
             Resource.Success(entities)

@@ -12,9 +12,6 @@ interface AnimeDao {
     @Query("SELECT * FROM anime")
     suspend fun getAllAnime(): List<AnimeEntity>
 
-    @Query("DELETE FROM anime")
-    suspend fun clearAll()
-
     @Insert(onConflict = OnConflictStrategy.REPLACE)
     suspend fun insertAll(anime: List<AnimeEntity>)
 }
